@@ -11,8 +11,8 @@ public class Program
     public static List<Group> Groups => GlobalState.Groups;
 
     public static string version = "v1.0 release";
-    public static string targetArch = "win-x64";
-    public static string relTime = "110925_2317";
+    public static string targetArch = "win";
+    public static string relTime = "071025_1154";
 
     public static void ShowAbout()
     {
