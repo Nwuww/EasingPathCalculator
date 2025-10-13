@@ -1,4 +1,4 @@
-# 🎵 曲线路径计算器 | Easing Path Calculator
+# 线路径计算器 | Easing Path Calculator
 
 [![Windows x86](https://img.shields.io/badge/platform-Windows%20x86-blue.svg)](https://github.com/Nwuww/EasingPathCalculator)
 [![Version](https://img.shields.io/badge/version-1.0--release-green.svg)](https://github.com/Nwuww/EasingPathCalculator)
