@@ -4,13 +4,13 @@
 [![Version](https://img.shields.io/badge/version-1.0--release-green.svg)](https://github.com/Nwuww/EasingPathCalculator)
 [![Build](https://img.shields.io/badge/build-110925__2317-orange.svg)](https://github.com/Nwuww/EasingPathCalculator)
 
-> 为音乐游戏谱面制作提供专业的缓动路径计算解决方案
+> 为音乐游戏谱面制作提供简单的缓动路径计算解决方案
 
 ---
 
 ## ✨ 项目简介
 
-**曲线路径计算器** 是一个专为音乐游戏谱面设计开发的工具，通过预设的缓动函数，快速计算出设定采样密度下每个采样点对应的数值，极大提升谱面制作效率。
+**曲线路径计算器** 是一个专为音乐游戏谱面设计开发的工具，通过预设的缓动函数，快速计算出设定采样密度下每个采样点对应的数值。
 **By**: 不吃bug的鱼鱼鱼sakanya
 
 ---
